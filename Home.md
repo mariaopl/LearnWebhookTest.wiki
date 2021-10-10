@@ -1,3 +1,3 @@
-Welcome to the LearnWebhookTest wiki! \n
-Set up a webhook for a GitHub repository! \n
+Welcome to the LearnWebhookTest wiki!
+Set up a webhook for a GitHub repository! 
 Testing Webhook
